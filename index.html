@@ -137,15 +137,23 @@ function productCard(p){
  <h3>${p.name}</h3>
  <div class="price">₹${p.price}</div>
 
- <label>Choose Size:</label>
- <select id="size-${p.id}">
- <option value="">Select Size</option>
- <option value="S">S</option>
- <option value="M">M</option>
- <option value="L">L</option>
- <option value="XL">XL</option>
- <option value="XXL">XXL</option>
- </select>
+${p.name.toLowerCase().includes("saree") ? `
+<label>Choose Size:</label>
+<select id="size-${p.id}">
+<option value="">Select Size</option>
+<option value="Free Size">Free Size</option>
+</select>
+` : `
+<label>Choose Size:</label>
+<select id="size-${p.id}">
+<option value="">Select Size</option>
+<option value="S">S</option>
+<option value="M">M</option>
+<option value="L">L</option>
+<option value="XL">XL</option>
+<option value="XXL">XXL</option>
+</select>
+`}
 
  <label>Choose Colour:</label>
  <select id="color-${p.id}">
