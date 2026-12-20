@@ -137,7 +137,8 @@ function productCard(p){
  <h3>${p.name}</h3>
  <div class="price">₹${p.price}</div>
 
-${p.name.toLowerCase().includes("saree") ? `
+$
+{p.name.toLowerCase().includes("saree") ? `
 <label>Choose Size:</label>
 <select id="size-${p.id}">
 <option value="">Select Size</option>
