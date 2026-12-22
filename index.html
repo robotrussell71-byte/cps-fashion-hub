@@ -130,7 +130,13 @@ footer{background:#111;color:white;text-align:center;padding:25px 10px;line-heig
   <h2>My Shopping Cart</h2>
   <div id="cartItems">Your cart is empty.</div>
   <h3 id="total" style="margin:15px 0">Total: ₹0</h3>
-  <button class="btn" onclick="checkout()">Order on WhatsApp</button>
+  <button
+ class="btn"
+ id="confirmOrderBtn"
+ style="display:none;background:#25d366;margin-top:10px"
+ onclick="confirmOrderSent()">
+ Confirm Order Sent
+  </button>
 </section>
 
 <section class="about">
@@ -306,7 +312,7 @@ function removeItem(i){
  "Size: "+size+"\n"+
  "Colour: "+color;
 
- sendWhatsApp(message);
+ sendWhatsApp(message,true);
   }
 
 
@@ -380,13 +386,34 @@ function sendWhatsApp(message){
 }
 
 
-function sendWhatsApp(message){
-  alert("Thank you! Your order has been placed successfully.");
- const phone="919693036797";
- if(phone.includes("X")){alert("Please add your WhatsApp number in the website code first.");return;}
- window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+function sendWhatsApp(message,isCartOrder=false){
+
+  const phone="919693036797";
+
+  window.open(
+    "https://wa.me/"+phone+"?text="+encodeURIComponent(message),
+    "_blank"
+  );
+
+  if(isCartOrder){
+    document.getElementById("confirmOrderBtn").style.display="inline-block";
+  }
 }
 
+function confirmOrderSent(){
+
+  if(!confirm("Have you sent the order on WhatsApp?")){
+    return;
+  }
+
+  cart=[];
+
+  updateCart();
+
+  document.getElementById("confirmOrderBtn").style.display="none";
+
+  alert("Cart cleared successfully!");
+}
 renderProducts();
 </script>
 </body>
