@@ -64,7 +64,27 @@ nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
 .about{background:#eee;padding:35px 7%;text-align:center;line-height:1.7}
 footer{background:#111;color:white;text-align:center;padding:25px 10px;line-height:2}
 #cartCount{color:#f5c542;font-weight:bold}
-@media(max-width:600px){.hero h1{font-size:28px}nav a{margin:0 5px}.card img{height:190px}}
+@media(max-width:600px){
+  .hero h1{font-size:28px}
+  nav a{margin:0 5px}
+
+  .products{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+
+  .card img{
+    height:160px;
+  }
+
+  .info{
+    padding:9px;
+  }
+
+  .info h3{
+    font-size:13px;
+  }
+}
 </style>
 </head>
   
