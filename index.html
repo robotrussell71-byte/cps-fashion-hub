@@ -309,6 +309,7 @@ function removeItem(i){
  sendWhatsApp(message);
   }
 
+
 function checkout(){
   if(!cart.length){
     alert("Your cart is empty");
@@ -321,50 +322,58 @@ function checkout(){
   const mobile=prompt("Enter your mobile number:");
   if(!mobile || !mobile.trim()) return;
 
+  const house=prompt("Enter House No. / Street / Locality:");
+  if(!house || !house.trim()) return;
 
-const house=prompt("Enter House No. / Street / Locality:");
-if(!house || !house.trim()) return;
+  const village=prompt("Enter Village / Town:");
+  if(!village || !village.trim()) return;
 
-const village=prompt("Enter Village / Town:");
-if(!village || !village.trim()) return;
+  const city=prompt("Enter City:");
+  if(!city || !city.trim()) return;
 
-const city=prompt("Enter City:");
-if(!city || !city.trim()) return;
+  const district=prompt("Enter District:");
+  if(!district || !district.trim()) return;
 
-const district=prompt("Enter District:");
-if(!district || !district.trim()) return;
+  const state=prompt("Enter State:");
+  if(!state || !state.trim()) return;
 
-const state=prompt("Enter State:");
-if(!state || !state.trim()) return;
+  const pincode=prompt("Enter 6-digit PIN Code:");
+  if(!/^[0-9]{6}$/.test(pincode)){
+    alert("Please enter a valid 6-digit PIN Code");
+    return;
+  }
 
-const pincode=prompt("Enter 6-digit PIN Code:");
-if(!/^[0-9]{6}$/.test(pincode)) {
-  alert("Please enter a valid 6-digit PIN Code");
-  return;
-}
+  const address=house+", "+village+", "+city+
+  ", "+district+", "+state+" - "+pincode;
 
-const address=house+", "+village+", "+city+
-", "+district+", "+state+" - "+pincode;
+  const items=cart.map(p=>
+    p.name+" - ₹"+p.price+
+    "\nSize: "+p.selectedSize+
+    "\nColour: "+p.selectedColor+
+    "\nQuantity: "+(p.quantity || 1)+
+    "\nSubtotal: ₹"+(p.price*(p.quantity || 1))
+  ).join("\n\n");
 
-
-
-const items=cart.map(p=>
- p.name+" - ₹"+p.price+
- "\nSize: "+p.selectedSize+
- "\nColour: "+p.selectedColor
-).join("\n\n");
-
-const total=cart.reduce((s,p)=>s+p.price,0);
-
+  const total=cart.reduce((s,p)=>
+    s+(p.price*(p.quantity || 1)),0);
 
   const message="NEW ORDER - C.P.S Fashion Hub\n"+
     "Customer: "+name+"\n"+
     "Mobile: "+mobile+"\n"+
     "Address: "+address+"\n"+
     "Products:\n"+items+
-    "\nTotal: ₹"+total;
+    "\n\nTotal: ₹"+total;
 
   sendWhatsApp(message);
+}
+
+function sendWhatsApp(message){
+  const phone="919693036797";
+
+  window.open(
+    "https://wa.me/"+phone+"?text="+encodeURIComponent(message),
+    "_blank"
+  );
 }
 
 
