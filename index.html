@@ -319,8 +319,11 @@ function checkout(){
   const name=prompt("Enter your full name:");
   if(!name || !name.trim()) return;
 
-  const mobile=prompt("Enter your mobile number:");
-  if(!mobile || !mobile.trim()) return;
+  const mobile=prompt("Enter your 10-digit mobile number:");
+if(!mobile || !/^[6-9][0-9]{9}$/.test(mobile.trim())){
+  alert("Please enter a valid 10-digit mobile number!");
+  return;
+}
 
   const house=prompt("Enter House No. / Street / Locality:");
   if(!house || !house.trim()) return;
@@ -338,10 +341,10 @@ function checkout(){
   if(!state || !state.trim()) return;
 
   const pincode=prompt("Enter 6-digit PIN Code:");
-  if(!/^[0-9]{6}$/.test(pincode)){
-    alert("Please enter a valid 6-digit PIN Code");
-    return;
-  }
+if(!pincode || !/^[0-9]{6}$/.test(pincode.trim())){
+  alert("Please enter a valid 6-digit PIN Code!");
+  return;
+}
 
   const address=house+", "+village+", "+city+
   ", "+district+", "+state+" - "+pincode;
