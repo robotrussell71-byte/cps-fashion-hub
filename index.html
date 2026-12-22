@@ -258,12 +258,26 @@ function removeItem(i){
  cart.splice(i,1);
  updateCart();
 }
-
-function quickOrder(id){
+  function quickOrder(id){
  const p=products.find(x=>x.id===id);
- sendWhatsApp("Hello, I want to order: "+p.name+" | Price: ₹"+p.price);
-}
 
+ const size=document.getElementById("size-"+id).value;
+ const color=document.getElementById("color-"+id).value;
+
+ if(!size || !color){
+   alert("Please select Size and Colour first!");
+   return;
+ }
+
+ const message=
+ "Hello, I want to order:\n"+
+ "Product: "+p.name+"\n"+
+ "Price: ₹"+p.price+"\n"+
+ "Size: "+size+"\n"+
+ "Colour: "+color;
+
+ sendWhatsApp(message);
+  }
 
 function checkout(){
   if(!cart.length){
