@@ -248,26 +248,6 @@ function addToCart(id){
  updateCart();
  alert("Product added to cart!");
 }
-  
- const p=products.find(x=>x.id===id);
-
- const size=document.getElementById("size-"+id).value;
- const color=document.getElementById("color-"+id).value;
-
- if(!size || !color){
-   alert("Please select Size and Colour first!");
-   return;
- }
-
- cart.push({
-   ...p,
-   selectedSize:size,
-   selectedColor:color
- });
-
- updateCart();
- alert(p.name+" added to cart!");
-}
 
 
 function updateCart(){
