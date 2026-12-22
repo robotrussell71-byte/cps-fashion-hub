@@ -64,31 +64,10 @@ nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
 .about{background:#eee;padding:35px 7%;text-align:center;line-height:1.7}
 footer{background:#111;color:white;text-align:center;padding:25px 10px;line-height:2}
 #cartCount{color:#f5c542;font-weight:bold}
-@media(max-width:600px){
-  .hero h1{font-size:28px}
-  nav a{margin:0 5px}
-
-  .products{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:10px;
-  }
-
-  .card img{
-    height:160px;
-  }
-
-  .info{
-    padding:9px;
-  }
-
-  .info h3{
-    font-size:13px;
-  }
-}
+@media(max-width:600px){.hero h1{font-size:28px}nav a{margin:0 5px}.card img{height:190px}}
 </style>
 </head>
-  
-<body>
+</html>
 
 <header>
   <div class="logo">C.P.S Fashion Hub</div>
@@ -228,59 +207,29 @@ if(!size || !color){
    return;
 }
 
-const existing=cart.find(item=>
-   item.id===id &&
-   item.selectedSize===size &&
-   item.selectedColor===color
-);
-
-if(existing){
-   existing.quantity++;
-}else{
-   cart.push({
-     ...p,
-     selectedSize:size,
-     selectedColor:color,
-     quantity:1
-   });
-}
+cart.push({
+   ...p,
+   selectedSize:size,
+   selectedColor:color
+});
 
 updateCart();
-alert("Product added to cart!");
+alert(p.name+" added to cart!");
 }
 
-function updateCart(){
 
-document.getElementById("cartCount").innerText=
-cart.reduce((sum,p)=>sum+(p.quantity || 1),0);
+function updateCart(){
+document.getElementById("cartCount").innerText=cart.length;
 
 document.getElementById("cartItems").innerHTML=cart.map((p,i)=>
 `<p>${p.name} - ₹${p.price}
 <br>Size: ${p.selectedSize || "N/A"}
 <br>Colour: ${p.selectedColor || "N/A"}
-<br>Quantity:
-<button onclick="changeQuantity(${i},-1)">−</button>
-${p.quantity || 1}
-<button onclick="changeQuantity(${i},1)">+</button>
-<br>Subtotal: ₹${p.price * (p.quantity || 1)}
-<br><button onclick="removeItem(${i})">Remove</button>
-</p>`
+<button onclick="removeItem(${i})">Remove</button></p>`
 ).join("") || "Your cart is empty.";
 
-const total=cart.reduce((sum,p)=>
-sum+(p.price*(p.quantity || 1)),0);
-
+const total=cart.reduce((sum,p)=>sum+p.price,0);
 document.getElementById("total").innerText="₹"+total;
-}
-
-function changeQuantity(i,amount){
-cart[i].quantity=(cart[i].quantity || 1)+amount;
-
-if(cart[i].quantity<=0){
-  cart.splice(i,1);
-}
-
-updateCart();
 }
 
 
@@ -288,26 +237,12 @@ function removeItem(i){
 cart.splice(i,1);
 updateCart();
 }
-  function quickOrder(id){
+
+function quickOrder(id){
 const p=products.find(x=>x.id===id);
-
-const size=document.getElementById("size-"+id).value;
-const color=document.getElementById("color-"+id).value;
-
-if(!size || !color){
-   alert("Please select Size and Colour first!");
-   return;
+sendWhatsApp("Hello, I want to order: "+p.name+" | Price: ₹"+p.price);
 }
 
-const message=
-"Hello, I want to order:\n"+
-"Product: "+p.name+"\n"+
-"Price: ₹"+p.price+"\n"+
-"Size: "+size+"\n"+
-"Colour: "+color;
-
-sendWhatsApp(message);
-  }
 
 function checkout(){
   if(!cart.length){
