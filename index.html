@@ -249,19 +249,38 @@ function addToCart(id){
  alert("Product added to cart!");
 }
 
-
 function updateCart(){
- document.getElementById("cartCount").innerText=cart.length;
+
+ document.getElementById("cartCount").innerText=
+ cart.reduce((sum,p)=>sum+(p.quantity || 1),0);
 
  document.getElementById("cartItems").innerHTML=cart.map((p,i)=>
  `<p>${p.name} - ₹${p.price}
  <br>Size: ${p.selectedSize || "N/A"}
  <br>Colour: ${p.selectedColor || "N/A"}
- <button onclick="removeItem(${i})">Remove</button></p>`
+ <br>Quantity:
+ <button onclick="changeQuantity(${i},-1)">−</button>
+ ${p.quantity || 1}
+ <button onclick="changeQuantity(${i},1)">+</button>
+ <br>Subtotal: ₹${p.price * (p.quantity || 1)}
+ <br><button onclick="removeItem(${i})">Remove</button>
+ </p>`
  ).join("") || "Your cart is empty.";
 
- const total=cart.reduce((sum,p)=>sum+p.price,0);
+ const total=cart.reduce((sum,p)=>
+ sum+(p.price*(p.quantity || 1)),0);
+
  document.getElementById("total").innerText="₹"+total;
+}
+
+function changeQuantity(i,amount){
+ cart[i].quantity=(cart[i].quantity || 1)+amount;
+
+ if(cart[i].quantity<=0){
+  cart.splice(i,1);
+ }
+
+ updateCart();
 }
 
 
