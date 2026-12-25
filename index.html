@@ -1,392 +1,562 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Google Verification -->
-  <meta name="google-site-verification" content="3x-gzN6wzZImux3WWxLZtMdhBLyOEm9Vb1qZstYca3U">
-
-  <!-- SEO -->
-  <title>C.P.S Fashion Hub | Online Clothing Store</title>
-
-  <meta name="description" content="Welcome to C.P.S Fashion Hub, your online clothing store. Shop stylish men's wear, women's wear, shirts, t-shirts, jeans, dresses and sarees at affordable prices.">
-
-  <meta name="robots" content="index, follow">
-
-  <link rel="canonical" href="https://robotrussell71-byte.github.io/cps-fashion-hub/">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="C.P.S Fashion Hub | Online Clothing Store">
-  <meta property="og:description" content="Shop stylish men's and women's clothing, sarees and more at C.P.S Fashion Hub.">
-  <meta property="og:url" content="https://robotrussell71-byte.github.io/cps-fashion-hub/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="C.P.S Fashion Hub">
-
-  <!-- Google Website Identity -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "OnlineStore",
-    "name": "C.P.S Fashion Hub",
-    "url": "https://robotrussell71-byte.github.io/cps-fashion-hub/",
-    "description": "Online clothing store for men's and women's fashion."
-  }
-  </script>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="3x-gzN6wzZImux3WWxLZtMdhBLyOEm9Vb1qZstYca3U">
+  <title>C.P.S Fashion Hub | Premium Online Clothing Store</title>
+  <meta name="description" content="Shop stylish men's and women's fashion at C.P.S Fashion Hub. Discover shirts, t-shirts, jeans, dresses and sarees at affordable prices.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://robotrussell71-byte.github.io/cps-fashion-hub/">
+  <meta property="og:title" content="C.P.S Fashion Hub | Premium Online Clothing Store">
+  <meta property="og:description" content="Discover your style with C.P.S Fashion Hub.">
+  <meta property="og:url" content="https://robotrussell71-byte.github.io/cps-fashion-hub/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="C.P.S Fashion Hub">
+  <meta name="theme-color" content="#171717">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OnlineStore",
+    "name": "C.P.S Fashion Hub",
+    "url": "https://robotrussell71-byte.github.io/cps-fashion-hub/",
+    "description": "Online clothing store for men's and women's fashion."
+  }
+  </script>
+  <style>
+    :root {
+      --ink: #171717;
+      --ink-soft: #292722;
+      --gold: #c5a04b;
+      --gold-dark: #a78332;
+      --ivory: #f3f0e8;
+      --ivory-deep: #e9e3d6;
+      --white: #fff;
+      --muted: #77736b;
+      --line: #e8e2d7;
+      --shadow: 0 12px 32px rgba(34, 29, 19, .08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    a { color: inherit; }
+    .site-header {
+      background: var(--ink);
+      color: var(--white);
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      border-bottom: 2px solid var(--gold);
+    }
+    .logo {
+      color: var(--gold);
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: .3px;
+      text-decoration: none;
+    }
+    .logo small {
+      display: block;
+      color: #e8e1d1;
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-top: -2px;
+    }
+    nav { display: flex; align-items: center; flex-wrap: wrap; gap: 17px; }
+    nav a {
+      color: #f7f5ef;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      transition: color .2s;
+    }
+    nav a:hover { color: var(--gold); }
+    #cartCount {
+      display: inline-flex;
+      min-width: 20px;
+      height: 20px;
+      align-items: center;
+      justify-content: center;
+      background: var(--gold);
+      color: var(--ink);
+      border-radius: 50%;
+      font-size: 11px;
+      margin-left: 3px;
+    }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 70px 18px 66px;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 15% 20%, rgba(197,160,75,.18), transparent 30%),
+        linear-gradient(120deg, #171717 0%, #302b20 58%, #171717 100%);
+      border-bottom: 5px solid var(--gold);
+    }
+    .eyebrow {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .hero h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.12; margin-bottom: 13px; }
+    .hero p { color: #e6e0d4; margin-bottom: 25px; font-size: 15px; }
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      background: var(--gold);
+      color: var(--ink);
+      padding: 12px 22px;
+      border: 1px solid var(--gold);
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .2s ease;
+    }
+    .btn:hover { background: #d8b65f; transform: translateY(-1px); }
+    .controls {
+      max-width: 1200px;
+      margin: 22px auto 0;
+      padding: 0 5%;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .controls input, .controls select {
+      flex: 1;
+      min-width: 145px;
+      padding: 12px 13px;
+      border: 1px solid #d8d0c1;
+      border-radius: 7px;
+      background: var(--white);
+      color: var(--ink);
+      font-size: 14px;
+      outline-color: var(--gold);
+    }
+    .section { max-width: 1200px; margin: auto; padding: 34px 5% 28px; }
+    .section-heading { text-align: center; margin-bottom: 23px; }
+    .section-heading .eyebrow { margin-bottom: 5px; }
+    .section h2 { font-size: 27px; letter-spacing: -.5px; }
+    .section-heading p { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      min-width: 0;
+      background: var(--white);
+      border: 1px solid rgba(197,160,75,.17);
+      border-radius: 13px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 16px 35px rgba(34,29,19,.12); }
+    .card img {
+      display: block;
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      background: var(--ivory-deep);
+    }
+    .info { padding: 13px; }
+    .info h3 { font-size: 16px; line-height: 1.35; min-height: 42px; margin-bottom: 5px; }
+    .price { color: var(--gold-dark); font-size: 22px; font-weight: 800; margin-bottom: 12px; }
+    .field { margin: 9px 0; }
+    .field label { display: block; font-size: 12px; color: #625d52; font-weight: 700; margin-bottom: 4px; }
+    .field select {
+      width: 100%;
+      min-height: 39px;
+      padding: 8px 9px;
+      border: 1px solid #d7d0c3;
+      border-radius: 6px;
+      background: #fff;
+      color: var(--ink);
+      font-size: 14px;
+    }
+    .card button {
+      display: block;
+      width: 100%;
+      margin-top: 8px;
+      min-height: 43px;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 14px;
+      transition: .2s;
+    }
+    .add { background: var(--ink); border: 1px solid var(--ink); color: var(--gold); }
+    .add:hover { background: #333; }
+    .order { background: var(--gold); border: 1px solid var(--gold); color: var(--ink); }
+    .order:hover { background: #d8b65f; }
+    .empty-message { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 25px 10px; }
+    .cart-panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .cart-row { padding: 13px 0; border-bottom: 1px solid var(--line); }
+    .cart-row:last-child { border-bottom: 0; }
+    .cart-row strong { display: block; margin-bottom: 4px; }
+    .cart-meta { color: var(--muted); font-size: 13px; }
+    .qty-controls { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+    .qty-controls button, .remove-btn {
+      border: 1px solid var(--line);
+      background: var(--ivory);
+      border-radius: 5px;
+      padding: 5px 11px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+    .remove-btn { margin-top: 8px; color: #8e2929; }
+    #total { margin: 16px 0; color: var(--gold-dark); font-size: 22px; }
+    .checkout-btn { width: 100%; max-width: 300px; }
+    .about {
+      margin-top: 15px;
+      padding: 38px 7%;
+      text-align: center;
+      line-height: 1.8;
+      background: var(--ivory-deep);
+      border-top: 1px solid #ddd4c3;
+      border-bottom: 1px solid #ddd4c3;
+    }
+    .about h2 { margin-bottom: 9px; }
+    .about p { max-width: 700px; margin: auto; color: #625d52; }
+    footer {
+      background: var(--ink);
+      color: #eee9df;
+      text-align: center;
+      padding: 28px 12px;
+      line-height: 2;
+      border-top: 3px solid var(--gold);
+    }
+    footer h3 { color: var(--gold); }
+    footer p { font-size: 13px; }
+    @media (min-width: 850px) {
+      .products { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+      .card img { height: 250px; }
+    }
+    @media (max-width: 600px) {
+      .site-header { padding: 13px 4%; }
+      .logo { font-size: 19px; }
+      nav { gap: 11px; }
+      nav a { font-size: 12px; }
+      .hero { padding: 52px 14px 48px; }
+      .hero p { font-size: 13px; }
+      .controls { padding: 0 4%; }
+      .section { padding: 27px 4% 22px; }
+      .section h2 { font-size: 23px; }
+      .products { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .card { border-radius: 11px; }
+      .card img { height: 175px; }
+      .info { padding: 10px; }
+      .info h3 { font-size: 13px; min-height: 36px; }
+      .price { font-size: 19px; margin-bottom: 9px; }
+      .field { margin: 8px 0; }
+      .field label { font-size: 11px; }
+      .field select { min-height: 36px; font-size: 12px; padding: 7px 5px; }
+      .card button { min-height: 40px; padding: 9px 5px; font-size: 12px; }
+    }
+    @media (max-width: 360px) {
+      .card img { height: 150px; }
+      .info { padding: 8px; }
+      .info h3 { font-size: 12px; }
+      nav { gap: 8px; }
+    }
+  </style>
 </head>
-
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7f7f7;color:#222}
-header{background:#111;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:23px;font-weight:bold;color:#f5c542}
-nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
-.hero{background:linear-gradient(120deg,#171717,#493333);color:white;text-align:center;padding:65px 15px}
-.hero h1{font-size:36px;margin-bottom:12px}
-.hero p{margin-bottom:22px;color:#ddd}
-.btn{display:inline-block;background:#f5c542;color:#111;padding:12px 22px;border:0;border-radius:5px;text-decoration:none;font-weight:bold;cursor:pointer}
-.controls{padding:25px 5%;display:flex;gap:10px;flex-wrap:wrap}
-.controls input,.controls select{padding:12px;border:1px solid #ccc;border-radius:5px;flex:1;min-width:140px}
-.section{padding:20px 5% 45px}
-.section h2{text-align:center;margin-bottom:25px;font-size:26px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
-.card{background:white;border-radius:9px;overflow:hidden;box-shadow:0 2px 10px #00000012}
-.card img{width:100%;height:220px;object-fit:cover;background:#eee}
-.info{padding:13px}
-.info h3{font-size:16px;margin-bottom:8px}
-.price{font-weight:bold;color:#b12727;margin-bottom:12px}
-.card button{width:100%;margin-top:7px;padding:10px;border:0;border-radius:4px;cursor:pointer;font-weight:bold}
-.add{background:#111;color:white}
-.order{background:#25d366;color:white}
-.about{background:#eee;padding:35px 7%;text-align:center;line-height:1.7}
-footer{background:#111;color:white;text-align:center;padding:25px 10px;line-height:2}
-#cartCount{color:#f5c542;font-weight:bold}
-@media(max-width:600px){
-  .hero h1{font-size:28px}
-  nav a{margin:0 5px}
-
-  .products{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:10px;
-  }
-
-  .card img{
-    height:160px;
-  }
-
-  .info{
-    padding:9px;
-  }
-
-  .info h3{
-    font-size:13px;
-  }
-}
-</style>
-</head>
-  
 <body>
 
-<header>
-  <div class="logo">C.P.S Fashion Hub</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#men">Men</a>
-    <a href="#women">Women</a>
-    <a href="#contact">Contact</a>
-    <a href="#cart">Cart <span id="cartCount">0</span></a>
-  </nav>
+<header class="site-header">
+  <a class="logo" href="#home">C.P.S Fashion Hub<small>Style Beyond Fashion</small></a>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#men">Men</a>
+    <a href="#women">Women</a>
+    <a href="#contact">Contact</a>
+    <a href="#cart">Cart <span id="cartCount">0</span></a>
+  </nav>
 </header>
 
 <section class="hero" id="home">
-  <h1>Welcome to C.P.S Fashion Hub</h1>
-  <p>Discover Your Style. Wear Your Confidence.</p>
-  <a href="#men" class="btn">Shop Now</a>
+  <div class="eyebrow">Everyday Style · Timeless Looks</div>
+  <h1>Discover Your Style</h1>
+  <p>Premium fashion. Affordable prices. Made for your confidence.</p>
+  <a href="#men" class="btn">Shop Collection</a>
 </section>
 
 <div class="controls">
-  <input id="search" type="text" placeholder="Search products..." oninput="renderProducts()">
-  <select id="category" onchange="renderProducts()">
-    <option value="All">All Categories</option>
-    <option value="Men">Men</option>
-    <option value="Women">Women</option>
-  </select>
+  <input id="search" type="search" placeholder="Search products..." aria-label="Search products" oninput="renderProducts()">
+  <select id="category" aria-label="Filter category" onchange="renderProducts()">
+    <option value="All">All Categories</option>
+    <option value="Men">Men</option>
+    <option value="Women">Women</option>
+  </select>
 </div>
 
 <section class="section" id="men">
-  <h2>Men's Collection</h2>
-  <div class="products" id="menProducts"></div>
+  <div class="section-heading">
+    <div class="eyebrow">Curated for him</div>
+    <h2>Men's Collection</h2>
+    <p>Refresh your wardrobe with everyday essentials.</p>
+  </div>
+  <div class="products" id="menProducts"></div>
 </section>
 
 <section class="section" id="women">
-  <h2>Women's Collection</h2>
-  <div class="products" id="womenProducts"></div>
+  <div class="section-heading">
+    <div class="eyebrow">Curated for her</div>
+    <h2>Women's Collection</h2>
+    <p>Find the pieces that express your style.</p>
+  </div>
+  <div class="products" id="womenProducts"></div>
 </section>
 
 <section class="section" id="cart">
-  <h2>My Shopping Cart</h2>
-  <div id="cartItems">Your cart is empty.</div>
-  <h3 id="total" style="margin:15px 0">Total: ₹0</h3>
-  <button class="btn" onclick="checkout()">Order on WhatsApp</button>
+  <div class="section-heading">
+    <div class="eyebrow">Your selections</div>
+    <h2>My Shopping Cart</h2>
+  </div>
+  <div class="cart-panel">
+    <div id="cartItems">Your cart is empty.</div>
+    <h3 id="total">Total: ₹0</h3>
+    <button class="btn checkout-btn" onclick="checkout()">Order on WhatsApp</button>
+  </div>
 </section>
 
 <section class="about">
-  <h2>About C.P.S Fashion Hub</h2>
-  <p>Welcome to C.P.S Fashion Hub. We bring you stylish and affordable fashion collections for men and women. Find your style and shop with us!</p>
+  <div class="eyebrow">Our promise</div>
+  <h2>About C.P.S Fashion Hub</h2>
+  <p>Welcome to C.P.S Fashion Hub. We bring you stylish and affordable fashion collections for men and women. Find your style and shop with us!</p>
 </section>
 
 <footer id="contact">
-  <h3>C.P.S Fashion Hub</h3>
-  <p>Fashion for Everyone</p>
-  <p>Contact us for orders and support.</p>
-  <p>© 2026 C.P.S Fashion Hub. All Rights Reserved.</p>
+  <h3>C.P.S Fashion Hub</h3>
+  <p>Fashion for Everyone</p>
+  <p>Contact us for orders and support.</p>
+  <p>© 2026 C.P.S Fashion Hub. All Rights Reserved.</p>
 </footer>
 
 <script>
-const products=[
-{id:1,name:"Men Casual T-Shirt",price:299,category:"Men",image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"},
-{id:2,name:"Men Stylish Shirt",price:499,category:"Men",image:"https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600"},
-{id:3,name:"Men Denim Jeans",price:699,category:"Men",image:"https://images.unsplash.com/photo-1542272604-787c3835535d?w=600"},
-{id:4,name:"Women Fashion Top",price:399,category:"Women",image:"https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=600"},
-{id:5,name:"Women Stylish Dress",price:799,category:"Women",image:"https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=600"},
-{id:6,name:"Women Casual Outfit",price:599,category:"Women",image:"https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600"},
-{id:7,name:"Men's Polo T-Shirt",price:299,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/02cf02c6dc49121bb5b1896177009d0472d18e9c/IMG-20261024-WA0149.jpg"},
-{id:8,name:"Men's Printed T-Shirt",price:249,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/fac2925d844519fb65faac80cff4514903213c84/IMG-20261024-WA0150.jpg"},
-  {id:9,name:"Men's Premium Polo T-Shirt",price:299,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/2a4d1a1e59468bee7810a9942df0e5aede28b3b9/IMG-20261024-WA0197.jpg"},
-  {id:10,name:"Men's Striped Casual Shirt",price:349,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/4cbc98575bfbb79101c2e54dfbde3cd76f6843af/IMG_20260614_173915.JPG"},
-  {id:11,name:"Boys Oversized Graphic T-Shirt",price:359,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/3b19540dd26208bc70f9e4a2da2b88966931b774/file_0000000036408211980322d122d080c5.png"},
-  {id:12,name:"Boys Oversized Graphic T-Shirt",price:349,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/4e76abc6618c3125f9d265a6eb095dfdd22ad0f8/file_000000008cc071f99751da9401a48d0c.png"},
-  {id:13,name:"Boys Shirt & Long Pant Combo",price:599,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/62b8b224e8a4e3ef45b3613e8206c24863ee6f51/file_00000000f90071fdb7630b1fe6214ca4.png"},
-  {id:14,name:"Women's Designer Saree",price:649,category:"Women",sizes:["Free Size"],image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/57f1be6b79f74d74a707841ca9a03eb9047ef2a3/file_0000000038748211890152864962459d.png"}
-  
+const products = [
+  {id:1,name:"Men Casual T-Shirt",price:299,category:"Men",image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"},
+  {id:2,name:"Men Stylish Shirt",price:499,category:"Men",image:"https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600"},
+  {id:3,name:"Men Denim Jeans",price:699,category:"Men",image:"https://images.unsplash.com/photo-1542272604-787c3835535d?w=600"},
+  {id:4,name:"Women Fashion Top",price:399,category:"Women",image:"https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=600"},
+  {id:5,name:"Women Stylish Dress",price:799,category:"Women",image:"https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=600"},
+  {id:6,name:"Women Casual Outfit",price:599,category:"Women",image:"https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600"},
+  {id:7,name:"Men's Polo T-Shirt",price:299,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/02cf02c6dc49121bb5b1896177009d0472d18e9c/IMG-20261024-WA0149.jpg"},
+  {id:8,name:"Men's Printed T-Shirt",price:249,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/fac2925d844519fb65faac80cff4514903213c84/IMG-20261024-WA0150.jpg"},
+  {id:9,name:"Men's Premium Polo T-Shirt",price:299,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/2a4d1a1e59468bee7810a9942df0e5aede28b3b9/IMG-20261024-WA0197.jpg"},
+  {id:10,name:"Men's Striped Casual Shirt",price:349,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/4cbc98575bfbb79101c2e54dfbde3cd76f6843af/IMG_20260614_173915.JPG"},
+  {id:11,name:"Boys Oversized Graphic T-Shirt",price:359,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/3b19540dd26208bc70f9e4a2da2b88966931b774/file_0000000036408211980322d122d080c5.png"},
+  {id:12,name:"Boys Oversized Graphic T-Shirt",price:349,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/4e76abc6618c3125f9d265a6eb095dfdd22ad0f8/file_000000008cc071f99751da9401a48d0c.png"},
+  {id:13,name:"Boys Shirt & Long Pant Combo",price:599,category:"Men",image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/62b8b224e8a4e3ef45b3613e8206c24863ee6f51/file_00000000f90071fdb7630b1fe6214ca4.png"},
+  {id:14,name:"Women's Designer Saree",price:649,category:"Women",sizes:["Free Size"],image:"https://raw.githubusercontent.com/robotrussell71-byte/cps-fashion-hub/57f1be6b79f74d74a707841ca9a03eb9047ef2a3/file_0000000038748211890152864962459d.png"}
 ];
-let cart=[];
 
+let cart = [];
 
-function productCard(p){
-const sizeOptions = p.sizes
-? p.sizes.map(size => `<option value="${size}">${size}</option>`).join("")
-: `
-<option value="S">S</option>
-<option value="M">M</option>
-<option value="L">L</option>
-<option value="XL">XL</option>
-<option value="XXL">XXL</option>
-`;
+function productCard(p) {
+  const sizeOptions = p.sizes
+    ? p.sizes.map(size => `<option value="${size}">${size}</option>`).join("")
+    : ["S","M","L","XL","XXL"].map(size => `<option value="${size}">${size}</option>`).join("");
 
-return `<div class="card">
-<img src="${p.image}" alt="${p.name}" loading="lazy">
-<div class="info">
-<h3>${p.name}</h3>
-<div class="price">₹${p.price}</div>
-
-<label>Choose Size:</label>
-<select id="size-${p.id}">
-<option value="">Select Size</option>
-${sizeOptions}
-</select>
-
-<label>Choose Colour:</label>
-<select id="color-${p.id}">
-<option value="">Select Colour</option>
-<option value="Black">Black</option>
-<option value="White">White</option>
-<option value="Blue">Blue</option>
-<option value="Red">Red</option>
-</select>
-
-<button class="add" onclick="addToCart(${p.id})">Add to Cart</button>
-<button class="order" onclick="quickOrder(${p.id})">Order Now</button>
-</div></div>`;
+  return `<article class="card">
+    <img src="${p.image}" alt="${p.name}" loading="lazy">
+    <div class="info">
+      <h3>${p.name}</h3>
+      <div class="price">₹${p.price}</div>
+      <div class="field">
+        <label for="size-${p.id}">Choose Size</label>
+        <select id="size-${p.id}">
+          <option value="">Select Size</option>${sizeOptions}
+        </select>
+      </div>
+      <div class="field">
+        <label for="color-${p.id}">Choose Colour</label>
+        <select id="color-${p.id}">
+          <option value="">Select Colour</option>
+          <option value="Black">Black</option>
+          <option value="White">White</option>
+          <option value="Blue">Blue</option>
+          <option value="Red">Red</option>
+        </select>
+      </div>
+      <button class="add" onclick="addToCart(${p.id})">Add to Cart</button>
+      <button class="order" onclick="quickOrder(${p.id})">Order Now</button>
+    </div>
+  </article>`;
 }
 
-function renderProducts(){
-const q=document.getElementById("search").value.toLowerCase();
-const cat=document.getElementById("category").value;
-const filtered=products.filter(p=>
-p.name.toLowerCase().includes(q) &&
-(cat==="All" || p.category===cat)
-);
-document.getElementById("menProducts").innerHTML=
-filtered.filter(p=>p.category==="Men").map(productCard).join("") || "No products found.";
-document.getElementById("womenProducts").innerHTML=
-filtered.filter(p=>p.category==="Women").map(productCard).join("") || "No products found.";
+function renderProducts() {
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const cat = document.getElementById("category").value;
+  const filtered = products.filter(p =>
+    p.name.toLowerCase().includes(q) && (cat === "All" || p.category === cat)
+  );
+  const men = filtered.filter(p => p.category === "Men");
+  const women = filtered.filter(p => p.category === "Women");
+  document.getElementById("menProducts").innerHTML =
+    men.map(productCard).join("") || '<p class="empty-message">No men's products found.</p>';
+  document.getElementById("womenProducts").innerHTML =
+    women.map(productCard).join("") || '<p class="empty-message">No women's products found.</p>';
 }
 
-
-function addToCart(id){
-const p=products.find(x=>x.id===id);
-
-const size=document.getElementById("size-"+id).value;
-const color=document.getElementById("color-"+id).value;
-
-if(!size || !color){
-   alert("Please select Size and Colour first!");
-   return;
+function getSelection(id) {
+  const size = document.getElementById("size-" + id)?.value || "";
+  const color = document.getElementById("color-" + id)?.value || "";
+  if (!size || !color) {
+    alert("Please select Size and Colour first!");
+    return null;
+  }
+  return {size, color};
 }
 
-const existing=cart.find(item=>
-   item.id===id &&
-   item.selectedSize===size &&
-   item.selectedColor===color
-);
+function addToCart(id) {
+  const p = products.find(x => x.id === id);
+  const selection = getSelection(id);
+  if (!p || !selection) return;
 
-if(existing){
-   existing.quantity++;
-}else{
-   cart.push({
-     ...p,
-     selectedSize:size,
-     selectedColor:color,
-     quantity:1
-   });
+  const existing = cart.find(item =>
+    item.id === id && item.selectedSize === selection.size && item.selectedColor === selection.color
+  );
+  if (existing) {
+    existing.quantity++;
+  } else {
+    cart.push({...p, selectedSize:selection.size, selectedColor:selection.color, quantity:1});
+  }
+  updateCart();
+  alert("Product added to cart!");
 }
 
-updateCart();
-alert("Product added to cart!");
+function updateCart() {
+  document.getElementById("cartCount").innerText =
+    cart.reduce((sum, p) => sum + p.quantity, 0);
+
+  document.getElementById("cartItems").innerHTML = cart.map((p, i) =>
+    `<div class="cart-row">
+      <strong>${p.name} — ₹${p.price}</strong>
+      <div class="cart-meta">Size: ${p.selectedSize} · Colour: ${p.selectedColor}</div>
+      <div class="qty-controls">
+        <button onclick="changeQuantity(${i},-1)" aria-label="Decrease quantity">−</button>
+        <span>${p.quantity}</span>
+        <button onclick="changeQuantity(${i},1)" aria-label="Increase quantity">+</button>
+      </div>
+      <div class="cart-meta">Subtotal: ₹${p.price * p.quantity}</div>
+      <button class="remove-btn" onclick="removeItem(${i})">Remove</button>
+    </div>`
+  ).join("") || "Your cart is empty.";
+
+  const total = cart.reduce((sum, p) => sum + p.price * p.quantity, 0);
+  document.getElementById("total").innerText = "Total: ₹" + total;
 }
 
-function updateCart(){
-
-document.getElementById("cartCount").innerText=
-cart.reduce((sum,p)=>sum+(p.quantity || 1),0);
-
-document.getElementById("cartItems").innerHTML=cart.map((p,i)=>
-`<p>${p.name} - ₹${p.price}
-<br>Size: ${p.selectedSize || "N/A"}
-<br>Colour: ${p.selectedColor || "N/A"}
-<br>Quantity:
-<button onclick="changeQuantity(${i},-1)">−</button>
-${p.quantity || 1}
-<button onclick="changeQuantity(${i},1)">+</button>
-<br>Subtotal: ₹${p.price * (p.quantity || 1)}
-<br><button onclick="removeItem(${i})">Remove</button>
-</p>`
-).join("") || "Your cart is empty.";
-
-const total=cart.reduce((sum,p)=>
-sum+(p.price*(p.quantity || 1)),0);
-
-document.getElementById("total").innerText="₹"+total;
+function changeQuantity(i, amount) {
+  if (!cart[i]) return;
+  cart[i].quantity += amount;
+  if (cart[i].quantity <= 0) cart.splice(i, 1);
+  updateCart();
 }
 
-function changeQuantity(i,amount){
-cart[i].quantity=(cart[i].quantity || 1)+amount;
-
-if(cart[i].quantity<=0){
-  cart.splice(i,1);
+function removeItem(i) {
+  cart.splice(i, 1);
+  updateCart();
 }
 
-updateCart();
+function quickOrder(id) {
+  const p = products.find(x => x.id === id);
+  const selection = getSelection(id);
+  if (!p || !selection) return;
+
+  const message =
+    "Hello, I want to order:\n" +
+    "Product: " + p.name + "\n" +
+    "Price: ₹" + p.price + "\n" +
+    "Size: " + selection.size + "\n" +
+    "Colour: " + selection.color;
+  sendWhatsApp(message);
 }
 
+function checkout() {
+  if (!cart.length) {
+    alert("Your cart is empty");
+    return;
+  }
 
-function removeItem(i){
-cart.splice(i,1);
-updateCart();
-}
-  function quickOrder(id){
-const p=products.find(x=>x.id===id);
+  const name = prompt("Enter your full name:");
+  if (!name || !name.trim()) return;
 
-const size=document.getElementById("size-"+id).value;
-const color=document.getElementById("color-"+id).value;
+  const mobile = prompt("Enter your 10-digit mobile number:");
+  if (!mobile || !/^[6-9][0-9]{9}$/.test(mobile.trim())) {
+    alert("Please enter a valid 10-digit mobile number!");
+    return;
+  }
 
-if(!size || !color){
-   alert("Please select Size and Colour first!");
-   return;
-}
+  const house = prompt("Enter House No. / Street / Locality:");
+  if (!house || !house.trim()) return;
+  const village = prompt("Enter Village / Town:");
+  if (!village || !village.trim()) return;
+  const city = prompt("Enter City:");
+  if (!city || !city.trim()) return;
+  const district = prompt("Enter District:");
+  if (!district || !district.trim()) return;
+  const state = prompt("Enter State:");
+  if (!state || !state.trim()) return;
 
-const message=
-"Hello, I want to order:\n"+
-"Product: "+p.name+"\n"+
-"Price: ₹"+p.price+"\n"+
-"Size: "+size+"\n"+
-"Colour: "+color;
+  const pincode = prompt("Enter 6-digit PIN Code:");
+  if (!pincode || !/^[0-9]{6}$/.test(pincode.trim())) {
+    alert("Please enter a valid 6-digit PIN Code!");
+    return;
+  }
 
-sendWhatsApp(message);
-  }
+  const address = [house, village, city, district, state + " - " + pincode]
+    .map(part => part.trim()).join(", ");
+  const items = cart.map(p =>
+    p.name + " - ₹" + p.price +
+    "\nSize: " + p.selectedSize +
+    "\nColour: " + p.selectedColor +
+    "\nQuantity: " + p.quantity +
+    "\nSubtotal: ₹" + (p.price * p.quantity)
+  ).join("\n\n");
+  const total = cart.reduce((sum, p) => sum + p.price * p.quantity, 0);
 
+  const message =
+    "NEW ORDER - C.P.S Fashion Hub\n" +
+    "Customer: " + name.trim() + "\n" +
+    "Mobile: " + mobile.trim() + "\n" +
+    "Address: " + address + "\n" +
+    "Products:\n" + items + "\n\nTotal: ₹" + total;
 
-function checkout(){
-  if(!cart.length){
-    alert("Your cart is empty");
-    return;
-  }
-
-  const name=prompt("Enter your full name:");
-  if(!name || !name.trim()) return;
-
-  const mobile=prompt("Enter your 10-digit mobile number:");
-if(!mobile || !/^[6-9][0-9]{9}$/.test(mobile.trim())){
-  alert("Please enter a valid 10-digit mobile number!");
-  return;
-}
-
-  const house=prompt("Enter House No. / Street / Locality:");
-  if(!house || !house.trim()) return;
-
-  const village=prompt("Enter Village / Town:");
-  if(!village || !village.trim()) return;
-
-  const city=prompt("Enter City:");
-  if(!city || !city.trim()) return;
-
-  const district=prompt("Enter District:");
-  if(!district || !district.trim()) return;
-
-  const state=prompt("Enter State:");
-  if(!state || !state.trim()) return;
-
-  const pincode=prompt("Enter 6-digit PIN Code:");
-if(!pincode || !/^[0-9]{6}$/.test(pincode.trim())){
-  alert("Please enter a valid 6-digit PIN Code!");
-  return;
+  sendWhatsApp(message);
 }
 
-  const address=house+", "+village+", "+city+
-  ", "+district+", "+state+" - "+pincode;
-
-  const items=cart.map(p=>
-    p.name+" - ₹"+p.price+
-    "\nSize: "+p.selectedSize+
-    "\nColour: "+p.selectedColor+
-    "\nQuantity: "+(p.quantity || 1)+
-    "\nSubtotal: ₹"+(p.price*(p.quantity || 1))
-  ).join("\n\n");
-
-  const total=cart.reduce((s,p)=>
-    s+(p.price*(p.quantity || 1)),0);
-
-  const message="NEW ORDER - C.P.S Fashion Hub\n"+
-    "Customer: "+name+"\n"+
-    "Mobile: "+mobile+"\n"+
-    "Address: "+address+"\n"+
-    "Products:\n"+items+
-    "\n\nTotal: ₹"+total;
-
-  sendWhatsApp(message);
-}
-
-function sendWhatsApp(message){
-  const phone="919693036797";
-
-  window.open(
-    "https://wa.me/"+phone+"?text="+encodeURIComponent(message),
-    "_blank"
-  );
-}
-
-
-function sendWhatsApp(message){
-  alert("Thank you! Your order has been placed successfully.");
-const phone="919693036797";
-if(phone.includes("X")){alert("Please add your WhatsApp number in the website code first.");return;}
-window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+function sendWhatsApp(message) {
+  const phone = "919693036797";
+  const url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+  window.open(url, "_blank", "noopener,noreferrer");
 }
 
 renderProducts();
+updateCart();
 </script>
 </body>
 </html>
