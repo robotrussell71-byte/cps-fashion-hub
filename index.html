@@ -416,9 +416,9 @@ function renderProducts() {
   const men = filtered.filter(p => p.category === "Men");
   const women = filtered.filter(p => p.category === "Women");
   document.getElementById("menProducts").innerHTML =
-    men.map(productCard).join("") || '<p class="empty-message">No men's products found.</p>';
+    men.map(productCard).join("") || "<p class='empty-message'>No men's products found.</p>";
   document.getElementById("womenProducts").innerHTML =
-    women.map(productCard).join("") || '<p class="empty-message">No women's products found.</p>';
+    women.map(productCard).join("") || "<p class='empty-message'>No women's products found.</p>";
 }
 
 function getSelection(id) {
