@@ -396,6 +396,11 @@ function productCard(p) {
   const sizeOptions = p.sizes
     ? p.sizes.map(size => `<option value="${size}">${size}</option>`).join("")
     : ["S","M","L","XL","XXL"].map(size => `<option value="${size}">${size}</option>`).join("");
+  const colors = p.colors || ["Black", "White", "Blue", "Red"];
+
+const colorOptions = colors.map(color =>
+  `<option value="${color}">${color}</option>`
+).join("");
 
   return `<article class="card">
     <img src="${p.image}" alt="${p.name}" loading="lazy">
@@ -419,19 +424,30 @@ function productCard(p) {
     </div>
   </article>`;
 }
-
 function renderProducts() {
   const q = document.getElementById("search").value.trim().toLowerCase();
   const cat = document.getElementById("category").value;
+
   const filtered = products.filter(p =>
-    p.name.toLowerCase().includes(q) && (cat === "All" || p.category === cat)
+    p.name.toLowerCase().includes(q) &&
+    (cat === "All" || p.category === cat)
   );
+
   const men = filtered.filter(p => p.category === "Men");
   const women = filtered.filter(p => p.category === "Women");
+  const kids = filtered.filter(p => p.category === "Kids");
+
   document.getElementById("menProducts").innerHTML =
-    men.map(productCard).join("") || "<p class='empty-message'>No men's products found.</p>";
+    men.map(productCard).join("") ||
+    "<p class='empty-message'>No men's products found.</p>";
+
   document.getElementById("womenProducts").innerHTML =
-    women.map(productCard).join("") || "<p class='empty-message'>No women's products found.</p>";
+    women.map(productCard).join("") ||
+    "<p class='empty-message'>No women's products found.</p>";
+
+  document.getElementById("kidsProducts").innerHTML =
+    kids.map(productCard).join("") ||
+    "<p class='empty-message'>No kids' products found.</p>";
 }
 
 function getSelection(id) {
