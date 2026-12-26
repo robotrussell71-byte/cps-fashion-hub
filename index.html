@@ -310,6 +310,7 @@
     <option value="All">All Categories</option>
     <option value="Men">Men</option>
     <option value="Women">Women</option>
+    <option value="Kids">Kids</option>
   </select>
 </div>
 
@@ -406,17 +407,13 @@ function productCard(p) {
         <select id="size-${p.id}">
           <option value="">Select Size</option>${sizeOptions}
         </select>
-      </div>
-      <div class="field">
-        <label for="color-${p.id}">Choose Colour</label>
-        <select id="color-${p.id}">
-          <option value="">Select Colour</option>
-          <option value="Black">Black</option>
-          <option value="White">White</option>
-          <option value="Blue">Blue</option>
-          <option value="Red">Red</option>
-        </select>
-      </div>
+   <div class="field">
+  <label for="color-${p.id}">Choose Colour</label>
+  <select id="color-${p.id}">
+    <option value="">Select Colour</option>
+    ${colorOptions}
+  </select>
+</div>
       <button class="add" onclick="addToCart(${p.id})">Add to Cart</button>
       <button class="order" onclick="quickOrder(${p.id})">Order Now</button>
     </div>
