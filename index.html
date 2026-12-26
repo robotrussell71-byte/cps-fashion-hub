@@ -442,6 +442,42 @@
   <p><strong>Last Updated:</strong> 26 December 2026</p>
 </section>
 
+<section id="reviews" style="max-width:900px;margin:30px auto;padding:25px 6%;background:#fff;border-radius:12px;line-height:1.8;">
+  <h2 style="color:#a78332;text-align:center;">Customer Reviews & Ratings</h2>
+  <p style="text-align:center;">Share your shopping experience with us!</p>
+
+  <form onsubmit="submitReview(event)">
+    <label>Your Name</label>
+    <input id="reviewName" type="text" required placeholder="Enter your name"
+      style="width:100%;padding:12px;margin:6px 0 15px;border:1px solid #ddd;border-radius:6px;">
+
+    <label>Select Product</label>
+    <select id="reviewProduct" required
+      style="width:100%;padding:12px;margin:6px 0 15px;border:1px solid #ddd;border-radius:6px;">
+      <option value="">Choose Product</option>
+    </select>
+
+    <label>Your Rating</label>
+    <select id="reviewRating" required
+      style="width:100%;padding:12px;margin:6px 0 15px;border:1px solid #ddd;border-radius:6px;">
+      <option value="">Select Stars</option>
+      <option value="5 Stars">⭐⭐⭐⭐⭐ Excellent</option>
+      <option value="4 Stars">⭐⭐⭐⭐ Very Good</option>
+      <option value="3 Stars">⭐⭐⭐ Good</option>
+      <option value="2 Stars">⭐⭐ Fair</option>
+      <option value="1 Star">⭐ Poor</option>
+    </select>
+
+    <label>Write Your Review</label>
+    <textarea id="reviewText" required placeholder="Write your experience..."
+      style="width:100%;padding:12px;margin:6px 0 15px;border:1px solid #ddd;border-radius:6px;min-height:110px;"></textarea>
+
+    <button type="submit" class="btn" style="width:100%;">
+      Submit Review on WhatsApp
+    </button>
+  </form>
+</section>
+
 
 <script>
 const products = [
