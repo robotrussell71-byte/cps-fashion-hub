@@ -692,6 +692,37 @@ function checkout() {
     "Address: " + address + "\n" +
     "Products:\n" + items + "\n\nTotal: ₹" + total;
 
+function populateReviewProducts() {
+  const select = document.getElementById("reviewProduct");
+
+  products.forEach(p => {
+    const option = document.createElement("option");
+    option.value = p.name;
+    option.textContent = p.name;
+    select.appendChild(option);
+  });
+}
+
+function submitReview(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("reviewName").value.trim();
+  const product = document.getElementById("reviewProduct").value;
+  const rating = document.getElementById("reviewRating").value;
+  const review = document.getElementById("reviewText").value.trim();
+
+  if (!name || !product || !rating || !review) {
+    alert("Please fill all review details!");
+    return;
+  }
+
+  const message =
+    "CUSTOMER REVIEW - C.P.S Fashion Hub\n\n" +
+    "Customer: " + name + "\n" +
+    "Product: " + product + "\n" +
+    "Rating: " + rating + "\n" +
+    "Review: " + review;
+
   sendWhatsApp(message);
 }
 
