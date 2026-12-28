@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://robotrussell71-byte.github.io/cps-fashion-hub/sitemap.xml
