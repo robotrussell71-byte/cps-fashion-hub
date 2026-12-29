@@ -104,11 +104,23 @@ a{color:inherit}
   box-shadow:0 0 12px rgba(197,160,75,.18);
 }
 .site-header nav a{
-  color:white;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--gold);
   text-decoration:none;
   font-size:13px;
   font-weight:bold;
+  padding:9px 15px;
+  border:1px solid var(--gold);
+  border-radius:7px;
+  background:#171717;
   white-space:nowrap;
+  transition:0.3s;
+}
+.site-header nav a:hover{
+  background:var(--gold);
+  color:#171717;
 }
 .site-header nav a:hover{color:var(--gold)}
 }
